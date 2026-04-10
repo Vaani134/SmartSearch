@@ -1,0 +1,260 @@
+2026-03-21 15:51:01,517 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-03-21 15:51:01,518 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-03-21 15:51:01,520 INFO werkzeug:  * Restarting with stat
+2026-03-21 15:56:32,783 INFO werkzeug:  * Restarting with stat
+2026-03-21 15:56:46,648 INFO werkzeug:  * Restarting with stat
+2026-03-21 15:56:59,636 INFO werkzeug:  * Restarting with stat
+2026-03-26 19:29:54,937 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-03-26 19:29:54,938 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-03-26 19:29:54,940 INFO werkzeug:  * Restarting with stat
+2026-03-26 19:33:15,552 INFO werkzeug:  * Restarting with stat
+2026-03-26 19:41:18,518 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-03-26 19:41:18,518 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-03-26 19:41:18,520 INFO werkzeug:  * Restarting with stat
+2026-03-26 19:50:47,506 INFO werkzeug:  * Restarting with stat
+2026-03-26 19:51:12,700 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-03-26 19:51:12,700 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-03-26 19:51:12,701 INFO werkzeug:  * Restarting with stat
+2026-03-26 20:16:09,801 INFO werkzeug:  * Restarting with stat
+2026-03-26 20:16:24,566 INFO werkzeug:  * Restarting with stat
+2026-03-26 20:17:17,667 INFO werkzeug:  * Restarting with stat
+2026-03-26 20:17:33,316 INFO werkzeug:  * Restarting with stat
+2026-03-26 20:24:44,937 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-03-26 20:24:44,937 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-03-26 20:24:44,939 INFO werkzeug:  * Restarting with stat
+2026-03-26 20:26:32,912 INFO werkzeug:  * Restarting with stat
+2026-03-27 19:23:31,894 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-03-27 19:23:31,895 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-03-27 19:23:31,897 INFO werkzeug:  * Restarting with stat
+2026-03-31 15:39:11,372 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-03-31 15:39:11,373 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-03-31 15:39:11,376 INFO werkzeug:  * Restarting with stat
+2026-04-01 16:12:30,213 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-01 16:12:30,214 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-01 16:12:30,217 INFO werkzeug:  * Restarting with stat
+2026-04-02 17:36:23,302 WARNING app: audit_logs migration skipped: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-02 17:36:23,302 WARNING app: audit_logs migration skipped: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-02 17:36:23,438 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-02 17:36:23,438 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-02 17:36:23,442 INFO werkzeug:  * Restarting with stat
+2026-04-02 19:46:07,633 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-02 19:46:07,634 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-02 19:46:07,636 INFO werkzeug:  * Restarting with stat
+2026-04-03 17:55:04,865 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-03 17:55:04,866 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-03 17:55:04,869 INFO werkzeug:  * Restarting with stat
+2026-04-08 19:33:03,313 INFO app: MBA engine background loader started
+2026-04-08 19:33:03,313 INFO mba_service.pipeline: MBA: cache miss — running full pipeline...
+2026-04-08 19:33:03,313 INFO app: MBA engine background loader started
+2026-04-08 19:33:03,315 ERROR mba_service.pipeline: MBA engine load failed (attempt 1/3): [WinError 3] The system cannot find the path specified: 'D:\\search&suggestion\\combine\\MBA\\marketbasket_analysis'
+2026-04-08 19:33:03,415 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-08 19:33:03,415 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-08 19:33:03,434 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 19:33:08,316 INFO mba_service.pipeline: MBA: cache miss — running full pipeline...
+2026-04-08 19:33:08,316 ERROR mba_service.pipeline: MBA engine load failed (attempt 2/3): [WinError 3] The system cannot find the path specified: 'D:\\search&suggestion\\combine\\MBA\\marketbasket_analysis'
+2026-04-08 19:33:13,317 INFO mba_service.pipeline: MBA: cache miss — running full pipeline...
+2026-04-08 19:33:13,318 ERROR mba_service.pipeline: MBA engine load failed (attempt 3/3): [WinError 3] The system cannot find the path specified: 'D:\\search&suggestion\\combine\\MBA\\marketbasket_analysis'
+2026-04-08 19:33:13,318 ERROR mba_service.pipeline: MBA engine failed to load after all retries
+2026-04-08 19:42:56,318 INFO app: MBA engine background loader started
+2026-04-08 19:42:56,319 INFO mba_service.pipeline: MBA: cache miss — running full pipeline...
+2026-04-08 19:42:56,318 INFO app: MBA engine background loader started
+2026-04-08 19:42:56,320 ERROR mba_service.pipeline: MBA engine load failed (attempt 1/3): [WinError 3] The system cannot find the path specified: 'D:\\search&suggestion\\combine\\MBA\\marketbasket_analysis'
+2026-04-08 19:42:56,396 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-08 19:42:56,397 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-08 19:42:56,425 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 19:43:01,321 INFO mba_service.pipeline: MBA: cache miss — running full pipeline...
+2026-04-08 19:43:01,322 ERROR mba_service.pipeline: MBA engine load failed (attempt 2/3): [WinError 3] The system cannot find the path specified: 'D:\\search&suggestion\\combine\\MBA\\marketbasket_analysis'
+2026-04-08 19:43:06,323 INFO mba_service.pipeline: MBA: cache miss — running full pipeline...
+2026-04-08 19:43:06,325 ERROR mba_service.pipeline: MBA engine load failed (attempt 3/3): [WinError 3] The system cannot find the path specified: 'D:\\search&suggestion\\combine\\MBA\\marketbasket_analysis'
+2026-04-08 19:43:06,326 ERROR mba_service.pipeline: MBA engine failed to load after all retries
+2026-04-08 19:44:00,702 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 19:44:21,440 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 19:45:47,334 INFO app: MBA engine background loader started
+2026-04-08 19:45:47,334 INFO mba_service.pipeline: MBA: loading from disk cache...
+2026-04-08 19:45:47,334 INFO app: MBA engine background loader started
+2026-04-08 19:45:47,899 INFO mba_service.pipeline: MBA engine ready: 24923 rules, 9273 groups
+2026-04-08 19:45:47,929 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-08 19:45:47,930 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-08 19:45:47,956 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 19:48:09,864 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 19:49:02,004 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 19:50:10,290 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 19:51:18,231 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 19:55:37,993 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 20:05:47,018 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 20:06:41,109 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 20:14:08,093 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 20:44:49,679 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-08 21:51:42,314 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 16:45:16,405 INFO app: MBA engine background loader started
+2026-04-09 16:45:16,406 INFO mba_service.pipeline: MBA: loading from disk cache...
+2026-04-09 16:45:16,405 INFO app: MBA engine background loader started
+2026-04-09 16:45:16,595 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-09 16:45:16,595 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-09 16:45:16,609 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 16:45:16,702 INFO mba_service.pipeline: MBA engine ready: 24923 rules, 9273 groups
+2026-04-09 16:45:57,742 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 16:51:22,100 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 16:51:56,712 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 16:52:05,308 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 16:52:37,594 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 17:01:26,309 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 17:02:06,633 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 17:58:58,299 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:00:30,503 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:00:50,352 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:00:59,501 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:01:58,669 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:09:34,582 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:10:10,514 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:10:19,070 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:11:07,429 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:11:21,293 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:15:31,983 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:16:25,973 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:17:44,478 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:18:40,432 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:18:52,867 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:19:06,774 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:19:21,102 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:19:54,654 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:21:17,881 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:46:50,799 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 18:57:06,671 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:03:44,780 INFO app: MBA engine background loader started
+2026-04-09 20:03:44,780 INFO app: MBA engine background loader started
+2026-04-09 20:03:44,790 INFO mba_service.pipeline: MBA engine ready: 0 rules
+2026-04-09 20:03:44,912 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-09 20:03:44,912 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-09 20:03:44,934 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:06:27,082 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:21:46,682 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:29:24,551 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:32:03,330 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:36:52,902 INFO app: MBA engine background loader started
+2026-04-09 20:36:52,902 INFO app: MBA engine background loader started
+2026-04-09 20:36:52,908 ERROR mba_service.pipeline: MBA load failed (attempt 1/3): Expecting ':' delimiter: line 1 column 245933 (char 245932)
+2026-04-09 20:36:52,948 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-09 20:36:52,949 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-09 20:36:52,961 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:36:57,920 ERROR mba_service.pipeline: MBA load failed (attempt 2/3): Expecting ':' delimiter: line 1 column 245933 (char 245932)
+2026-04-09 20:37:02,928 ERROR mba_service.pipeline: MBA load failed (attempt 3/3): Expecting ':' delimiter: line 1 column 245933 (char 245932)
+2026-04-09 20:37:02,929 ERROR mba_service.pipeline: MBA engine failed after all retries
+2026-04-09 20:37:47,267 INFO app: MBA engine background loader started
+2026-04-09 20:37:47,267 INFO app: MBA engine background loader started
+2026-04-09 20:37:47,277 ERROR mba_service.pipeline: MBA load failed (attempt 1/3): Expecting ':' delimiter: line 1 column 245933 (char 245932)
+2026-04-09 20:37:47,333 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-09 20:37:47,334 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-09 20:37:47,350 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:37:52,286 ERROR mba_service.pipeline: MBA load failed (attempt 2/3): Expecting ':' delimiter: line 1 column 245933 (char 245932)
+2026-04-09 20:37:57,295 ERROR mba_service.pipeline: MBA load failed (attempt 3/3): Expecting ':' delimiter: line 1 column 245933 (char 245932)
+2026-04-09 20:37:57,296 ERROR mba_service.pipeline: MBA engine failed after all retries
+2026-04-09 20:40:37,208 INFO app: MBA engine background loader started
+2026-04-09 20:40:37,208 INFO app: MBA engine background loader started
+2026-04-09 20:40:37,363 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.94:5000
+2026-04-09 20:40:37,364 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-09 20:40:37,383 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:43:14,731 INFO fast_mba: ===== MBA PIPELINE START =====
+2026-04-09 20:43:14,854 INFO fast_mba: Total transactions     : 89637
+2026-04-09 20:43:14,855 INFO fast_mba: Raw product keys       : 23751
+2026-04-09 20:43:14,857 INFO fast_mba: Starting preprocessing...
+2026-04-09 20:43:15,080 INFO fast_mba: Before filtering       : 23751 unique product_keys (Target '65013' present: True)
+2026-04-09 20:43:15,397 INFO fast_mba: Min product freq       : 13
+2026-04-09 20:43:15,398 INFO fast_mba: Product keys removed   : 8753
+2026-04-09 20:43:15,947 INFO fast_mba: After freq filter      : 14998 unique product_keys (Target '65013' present: True)
+2026-04-09 20:43:17,679 INFO fast_mba: Avg basket size        : 18.41
+2026-04-09 20:43:17,684 INFO fast_mba: Median basket size     : 11.00
+2026-04-09 20:43:17,722 INFO fast_mba: Transactions after     : 79507
+2026-04-09 20:43:17,771 INFO fast_mba: Product keys after     : 14996
+2026-04-09 20:43:19,991 INFO fast_mba: Products after preproc : 14996
+2026-04-09 20:43:20,071 INFO fast_mba: Transactions           : 79507
+2026-04-09 20:43:20,072 INFO fast_mba: Min support            : 0.005
+2026-04-09 20:43:20,072 INFO fast_mba: Support count threshold: 398
+2026-04-09 20:43:20,489 INFO fast_mba: Prefilter factor       : 0.500
+2026-04-09 20:43:20,490 INFO fast_mba: Items before prefilter : 14996
+2026-04-09 20:43:20,490 INFO fast_mba: Items after prefilter  : 1426
+2026-04-09 20:43:20,490 INFO fast_mba: Items removed          : 13570
+2026-04-09 20:43:26,080 INFO fast_mba: Frequent itemsets found: 2352
+2026-04-09 20:43:26,139 INFO fast_mba: Generated 2651 rules covering 229 unique item antecedents
+2026-04-09 20:43:26,139 INFO fast_mba: Sample rule antecedents: ['89574', '89485', '59666', '62420', '59763', '87743', '89488', '62506', '93670', '62286']
+2026-04-09 20:43:26,140 INFO fast_mba: Initial rules          : 2651
+2026-04-09 20:43:26,140 INFO fast_mba: Min confidence         : 0.2
+2026-04-09 20:43:26,140 INFO fast_mba: Min lift               : 1.2
+2026-04-09 20:43:26,141 INFO fast_mba: Rules after lift filter: 2651
+2026-04-09 20:43:26,142 INFO fast_mba: Final rules            : 2651
+2026-04-09 20:43:26,161 INFO fast_mba: Final rules count      : 2651
+2026-04-09 20:43:27,056 INFO fast_mba: Pipeline completed in  : 12.32 sec
+2026-04-09 20:43:27,057 INFO fast_mba: ===== MBA PIPELINE END =====
+2026-04-09 20:43:27,304 INFO mba_service.pipeline: MBA pipeline done — 2651 rules
+2026-04-09 20:43:27,481 INFO mba_service.pipeline: MBA engine ready: 2651 rules
+2026-04-09 20:44:33,292 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 20:44:59,145 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 23:11:28,626 INFO app: MBA engine background loader started
+2026-04-09 23:11:28,626 INFO app: MBA engine background loader started
+2026-04-09 23:11:28,744 INFO mba_service.pipeline: MBA engine ready: 2651 rules
+2026-04-09 23:11:28,786 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.112.70.239:5000
+2026-04-09 23:11:28,787 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-09 23:11:28,811 INFO werkzeug:  * Restarting with watchdog (windowsapi)
+2026-04-09 23:13:42,933 INFO werkzeug:  * Restarting with watchdog (windowsapi)

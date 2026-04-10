@@ -1,0 +1,28 @@
+{
+  "db": {
+    "host": "localhost",
+    "port": 3306,
+    "database": "cloudbbtl_novx",
+    "user": "root",
+    "password": ""
+  },
+  "extraction": {
+    "date_from": "2024-01-01",
+    "date_to": "",
+    "location_id": "",
+    "min_basket_size": 2
+  },
+  "mba": {
+    "min_support": 0.005,
+    "min_confidence": 0.2,
+    "min_lift": 1.2,
+    "max_itemset_len": 2,
+    "top_rules": 50,
+    "min_product_freq": 13,
+    "max_basket_size": 0
+  },
+  "export": {
+    "output_dir": "./mba_output",
+    "format": "csv"
+  }
+}
